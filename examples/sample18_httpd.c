@@ -11,6 +11,7 @@
 #include "../libs/xbee.c"
 #include "../libs/kbhit.c"
 #include <sys/socket.h>
+#include <sys/file.h>
 // #include <windows.h>						// Sleep
 #define HTTP_PORT	80						// HTTPサーバのポート番号
 #define HTDOCS "examples/htdocs/index.html" // 公開HTMLファイル
